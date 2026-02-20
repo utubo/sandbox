@@ -14,7 +14,6 @@ jobs:
           fetch-depth: 0
       - uses: utubo/actions-auto-squash-merge@main
         with:
-          target-branch: 'master'
           # source-branch: 'develop'  # default
           # target-branch: 'main'     # default
 
